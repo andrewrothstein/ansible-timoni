@@ -1,7 +1,8 @@
 #!/usr/bin/env sh
 set -e
-DIR=~/Downloads
 MIRROR=https://github.com/stefanprodan/timoni/releases/download
+DIR=$(mktemp -d)
+trap 'rm -rf "$DIR"' EXIT
 
 dl()
 {
@@ -15,9 +16,15 @@ dl()
 
     # https://github.com/stefanprodan/timoni/releases/download/v0.13.1/timoni_0.13.1_linux_amd64.tar.gz
     local url="${MIRROR}/v${ver}/${file}"
+    local hash
+    hash=$(awk -v f="$file" '$2 == f || $2 == "*" f { print $1 }' "$lhashes")
+    if ! printf '%s' "$hash" | grep -Eq '^[0-9a-f]{64}$'; then
+        echo "ERROR: no valid sha256 for ${file} in ${lhashes}" >&2
+        exit 1
+    fi
 
-    printf "    # %s\n" $url
-    printf "    %s: sha256:%s\n" $platform $(fgrep $file $lhashes | awk '{ print $1 }')
+    printf "    # %s\n" "$url"
+    printf "    %s: sha256:%s\n" "$platform" "$hash"
 }
 
 dl_ver() {
@@ -29,18 +36,17 @@ dl_ver() {
     # https://github.com/stefanprodan/timoni/releases/download/v0.13.1/timoni_0.13.1_checksums.txt
     local url="${MIRROR}/v${ver}/${f}"
 
-    if [ ! -e "${lhashes}" ];
-    then
-        curl -sSLf -o $lhashes $url
-    fi
+    curl -fsSL --proto '=https' --tlsv1.2 -o "$lhashes" "$url"
 
-    printf "  # %s\n" $url
-    printf "  '%s':\n" $ver
-    dl $ver $lhashes darwin amd64
-    dl $ver $lhashes darwin arm64
-    dl $ver $lhashes linux amd64
-    dl $ver $lhashes linux arm64
-    dl $ver $lhashes windows amd64 zip
+    printf "  # %s\n" "$url"
+    printf "  '%s':\n" "$ver"
+    dl "$ver" "$lhashes" darwin amd64
+    dl "$ver" "$lhashes" darwin arm64
+    dl "$ver" "$lhashes" linux amd64
+    dl "$ver" "$lhashes" linux arm64
+    dl "$ver" "$lhashes" windows amd64 zip
 }
 
-dl_ver ${1:-0.22.0}
+for v in "${@:-0.38.0}"; do
+    dl_ver "$v"
+done

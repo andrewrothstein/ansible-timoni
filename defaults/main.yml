@@ -1,6 +1,6 @@
 ---
 # defaults file for timoni
-timoni_ver: 0.22.0
+timoni_ver: 0.38.0
 
 timoni_arch_map:
   aarch64: arm64
@@ -35,3 +35,243 @@ timoni_checksums:
     linux_arm64: sha256:4f0067ca1a5df51b10ddfc3f770e455e2239a0f8e058b73e77a98ba506cc522e
     # https://github.com/stefanprodan/timoni/releases/download/v0.22.0/timoni_0.22.0_windows_amd64.zip
     windows_amd64: sha256:d5fb68b2833eeb299a7a6b37a5092803a5a32b07cf2bb0a57c4a625767f68026
+  # https://github.com/stefanprodan/timoni/releases/download/v0.22.1/timoni_0.22.1_checksums.txt
+  '0.22.1':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.22.1/timoni_0.22.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:40ff6f936b19153bda8f908ec527d930ce6427764d43090034e9c0083bbf9212
+    # https://github.com/stefanprodan/timoni/releases/download/v0.22.1/timoni_0.22.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:ee1bd9c043d6bacbe72fe0aed6ae5ab9406592002a2587e4d8b2907abc821973
+    # https://github.com/stefanprodan/timoni/releases/download/v0.22.1/timoni_0.22.1_linux_amd64.tar.gz
+    linux_amd64: sha256:9f3ba1c55065e1360807ab77b0db1b105d725235068a67f58141df0dcb5217db
+    # https://github.com/stefanprodan/timoni/releases/download/v0.22.1/timoni_0.22.1_linux_arm64.tar.gz
+    linux_arm64: sha256:65f2362cdbf3f10616024e027aea389f330b5ec5aff627437a913e420430fdc7
+    # https://github.com/stefanprodan/timoni/releases/download/v0.22.1/timoni_0.22.1_windows_amd64.zip
+    windows_amd64: sha256:d33a56bea58789df2c858f5dd31aec7444824cd6d3cd867e53389600b26be1ad
+  # https://github.com/stefanprodan/timoni/releases/download/v0.23.0/timoni_0.23.0_checksums.txt
+  '0.23.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.23.0/timoni_0.23.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:fe885c223c7f0fe0d032a1c8f74588694f23612cb54de7d97f5c4dc5ccc95e6f
+    # https://github.com/stefanprodan/timoni/releases/download/v0.23.0/timoni_0.23.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:d87a6e916283d1379d32c43c55e38cdf3d9347dc4c93cf52edd2d50a5ca8dfac
+    # https://github.com/stefanprodan/timoni/releases/download/v0.23.0/timoni_0.23.0_linux_amd64.tar.gz
+    linux_amd64: sha256:da2972b0cfaf121764b28bd4a7cfb34ac1521b287f3a91c2e48d1775b7e53fd5
+    # https://github.com/stefanprodan/timoni/releases/download/v0.23.0/timoni_0.23.0_linux_arm64.tar.gz
+    linux_arm64: sha256:39787509fb8a5f9ff1cb8aa19b2c65f8cf8f12d2ee0d659681080b4821c9753f
+    # https://github.com/stefanprodan/timoni/releases/download/v0.23.0/timoni_0.23.0_windows_amd64.zip
+    windows_amd64: sha256:85b8f2e5b3a1f9d0f6879501d5057b4b53be9178879705552482df7fa0d3d3d2
+  # https://github.com/stefanprodan/timoni/releases/download/v0.24.0/timoni_0.24.0_checksums.txt
+  '0.24.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.24.0/timoni_0.24.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:5e5e58d4acf6b2d99b4bce0c4fb03b27c5d25c7be8c620b68a985e889f9f75dd
+    # https://github.com/stefanprodan/timoni/releases/download/v0.24.0/timoni_0.24.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:38034f8ff71820b3ea89d1d971f4ed963160f643fa6c3b97c1d60091f4526fef
+    # https://github.com/stefanprodan/timoni/releases/download/v0.24.0/timoni_0.24.0_linux_amd64.tar.gz
+    linux_amd64: sha256:f6c8ce38849364218e2f470f19da2f0af1530f88e78aa9a3437a9af1e9beb2e5
+    # https://github.com/stefanprodan/timoni/releases/download/v0.24.0/timoni_0.24.0_linux_arm64.tar.gz
+    linux_arm64: sha256:058128a2071907f3bb45f5fa48a6efe3ccd1d4eeac2cae4d9bee80ff8959b4e5
+    # https://github.com/stefanprodan/timoni/releases/download/v0.24.0/timoni_0.24.0_windows_amd64.zip
+    windows_amd64: sha256:4fb2e0706e56a3ebd9a8f75c83d1f92ce0e31b12b2414d81eecd60a184cb1e9b
+  # https://github.com/stefanprodan/timoni/releases/download/v0.25.0/timoni_0.25.0_checksums.txt
+  '0.25.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.0/timoni_0.25.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:4b63381341380972b99b44c497656a53b21ee16580830ceaa2a16bc26ac52dfb
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.0/timoni_0.25.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:6642d7f44bf6f2d525c0475ca80f6bf71166af7e37a65887c5d9d82910991f62
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.0/timoni_0.25.0_linux_amd64.tar.gz
+    linux_amd64: sha256:0cbb2b9d8c6dd8d88157340f55007f21b7eec2fe3a47d2dd5bb4857b890999af
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.0/timoni_0.25.0_linux_arm64.tar.gz
+    linux_arm64: sha256:b3481a14ba2363fffe0b948740de35afb6ca54d62de6589c6d3de0a6e181ae9d
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.0/timoni_0.25.0_windows_amd64.zip
+    windows_amd64: sha256:41b215622f664b19d7715543bb729b1718ddbcb7404aea04b0cdf7128c923ef7
+  # https://github.com/stefanprodan/timoni/releases/download/v0.25.1/timoni_0.25.1_checksums.txt
+  '0.25.1':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.1/timoni_0.25.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:5e96deab0890145080d66500a2ce4db6d862bc2eb7032e1c243c8b6c08fb96ac
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.1/timoni_0.25.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:bac004aef9b32fe5f4efa5d8fa64e57664a8f80334a3de8bb43135acb5f978f0
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.1/timoni_0.25.1_linux_amd64.tar.gz
+    linux_amd64: sha256:15a3fc0acf7285adf6393333d5aaaa9ace6e175b02480cd9ca026cc6a8fc1d3a
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.1/timoni_0.25.1_linux_arm64.tar.gz
+    linux_arm64: sha256:862e0b2b0b7b7656453227e9ffe3013df7b88fa3dd1a04876f8ec1e0ea7aee49
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.1/timoni_0.25.1_windows_amd64.zip
+    windows_amd64: sha256:4f599584aee2ffcf5f1764d2e1b307cde959af34f8d80478b974d1ba5c660e42
+  # https://github.com/stefanprodan/timoni/releases/download/v0.25.2/timoni_0.25.2_checksums.txt
+  '0.25.2':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.2/timoni_0.25.2_darwin_amd64.tar.gz
+    darwin_amd64: sha256:875eac135080741a39b1d98de74f3c0e637649371830b040dc35648043d7e939
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.2/timoni_0.25.2_darwin_arm64.tar.gz
+    darwin_arm64: sha256:38942a68ed29e5ed134555ddc98c7ff1a043b9c2251e9fdad22a039c638d502e
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.2/timoni_0.25.2_linux_amd64.tar.gz
+    linux_amd64: sha256:eb49bdb50a63c8f00bc148aaccba64077a019fe127bc63551a5a4d144e4592ab
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.2/timoni_0.25.2_linux_arm64.tar.gz
+    linux_arm64: sha256:1b9fabe61ba11bc23b0fc127a06549774f3cb9d5efe48f432b908223c2c38f32
+    # https://github.com/stefanprodan/timoni/releases/download/v0.25.2/timoni_0.25.2_windows_amd64.zip
+    windows_amd64: sha256:6818d67c3011ee57a7349c8db91e3686c539eb36c2ed8c43e8cc0871d00d0eaf
+  # https://github.com/stefanprodan/timoni/releases/download/v0.26.0/timoni_0.26.0_checksums.txt
+  '0.26.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.26.0/timoni_0.26.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:a7eb6d70900bd759771050362159c964ccf3464ce1c9aa76d1d96ddc57d0122d
+    # https://github.com/stefanprodan/timoni/releases/download/v0.26.0/timoni_0.26.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:bc9e3119801f1831886f832e7053633278eb74bb496fdc990d1c06427af78cb1
+    # https://github.com/stefanprodan/timoni/releases/download/v0.26.0/timoni_0.26.0_linux_amd64.tar.gz
+    linux_amd64: sha256:a57f32fac1c28066d7641b97758062425c36ad29fa166d966003c33bfc5335a5
+    # https://github.com/stefanprodan/timoni/releases/download/v0.26.0/timoni_0.26.0_linux_arm64.tar.gz
+    linux_arm64: sha256:340a5a0b1050af113650c8980ce5f9d9afc1bee3de8ac5b7ac8e1f6dcb928faf
+    # https://github.com/stefanprodan/timoni/releases/download/v0.26.0/timoni_0.26.0_windows_amd64.zip
+    windows_amd64: sha256:1051ff8093720fe1f483c482dbabd33044ca04e44a4b8a9a879c46dabc972712
+  # https://github.com/stefanprodan/timoni/releases/download/v0.27.0/timoni_0.27.0_checksums.txt
+  '0.27.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.27.0/timoni_0.27.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:076eaaec5e323c1302b49974d02853597aab79757c7dca4dfcb550a87419e542
+    # https://github.com/stefanprodan/timoni/releases/download/v0.27.0/timoni_0.27.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:d7707f16af02154157666e4b8f188fad780ff3e97756d1ce18d2c85695f43d89
+    # https://github.com/stefanprodan/timoni/releases/download/v0.27.0/timoni_0.27.0_linux_amd64.tar.gz
+    linux_amd64: sha256:e35e95494f34618d15dcdd608fe0cc220a4e9007d6a682b906cf225e83363863
+    # https://github.com/stefanprodan/timoni/releases/download/v0.27.0/timoni_0.27.0_linux_arm64.tar.gz
+    linux_arm64: sha256:7c67143ed9ca7c93b7ade25879db6d839955250f511bc0ddd779e71c2c302d58
+    # https://github.com/stefanprodan/timoni/releases/download/v0.27.0/timoni_0.27.0_windows_amd64.zip
+    windows_amd64: sha256:7a6fd6cdb1b2239f5e5b74fc95730ded302b9b5ea20f6025a48b95bcaaaaf8fe
+  # https://github.com/stefanprodan/timoni/releases/download/v0.27.1/timoni_0.27.1_checksums.txt
+  '0.27.1':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.27.1/timoni_0.27.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:cacaf05e185c0931a8783e53b7b285d970dd260a8c1225dad4679402e4135054
+    # https://github.com/stefanprodan/timoni/releases/download/v0.27.1/timoni_0.27.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:0ebed7e4a5bb2e5dbd69395d81c69a781b76663f4be741f29f3d7bddbede17ad
+    # https://github.com/stefanprodan/timoni/releases/download/v0.27.1/timoni_0.27.1_linux_amd64.tar.gz
+    linux_amd64: sha256:e222cd6fbeb73644a73ff294614f10b4af30712dc91bbbee96a1824edd5016e6
+    # https://github.com/stefanprodan/timoni/releases/download/v0.27.1/timoni_0.27.1_linux_arm64.tar.gz
+    linux_arm64: sha256:ef97c4c7760d0057431748a977196a811bc46c0684f442bf5f095bcc9677af31
+    # https://github.com/stefanprodan/timoni/releases/download/v0.27.1/timoni_0.27.1_windows_amd64.zip
+    windows_amd64: sha256:e27c8b00ae7e8151dd1a20d61ae825d0891d08cdf09152752736a4f25d6d515b
+  # https://github.com/stefanprodan/timoni/releases/download/v0.28.0/timoni_0.28.0_checksums.txt
+  '0.28.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.28.0/timoni_0.28.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:fba5b1de1770ae9b747c8a92483d5e3e06e144eb651fe23639f154b2f7da0728
+    # https://github.com/stefanprodan/timoni/releases/download/v0.28.0/timoni_0.28.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:f84fcbda0bb016ec2a8b92a5dc81816b38d3ec154080ad540cdee8585cb5f2df
+    # https://github.com/stefanprodan/timoni/releases/download/v0.28.0/timoni_0.28.0_linux_amd64.tar.gz
+    linux_amd64: sha256:57bc4c3fea75f872014c48c570d2cbd88f7d101a83cb9c5a5814d52998a0546a
+    # https://github.com/stefanprodan/timoni/releases/download/v0.28.0/timoni_0.28.0_linux_arm64.tar.gz
+    linux_arm64: sha256:93f6ba48982dd39546a62cfadc61eae5cb1ab676d9f9bb5ce9f6763a0ac72087
+    # https://github.com/stefanprodan/timoni/releases/download/v0.28.0/timoni_0.28.0_windows_amd64.zip
+    windows_amd64: sha256:f6a53ecfd4d62271e1c45903dafd8951185a72cd9ab88f1271383b6977a28b36
+  # https://github.com/stefanprodan/timoni/releases/download/v0.29.0/timoni_0.29.0_checksums.txt
+  '0.29.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.29.0/timoni_0.29.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:ac0e8e67c787dafb9760c56444ebce70a4edf376de691190a0fbf2c901c3c657
+    # https://github.com/stefanprodan/timoni/releases/download/v0.29.0/timoni_0.29.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:157200d026e5a56f70921d08c7b2d9927ce42371c2ddbf08d03604ff723c562a
+    # https://github.com/stefanprodan/timoni/releases/download/v0.29.0/timoni_0.29.0_linux_amd64.tar.gz
+    linux_amd64: sha256:cd958586073d28e4dee33f46197f9861bcb783309feb617eee8d8e1eb2b9bb6d
+    # https://github.com/stefanprodan/timoni/releases/download/v0.29.0/timoni_0.29.0_linux_arm64.tar.gz
+    linux_arm64: sha256:9e435849495b4baabdc5cb157dd5d42b4d3a8fba4c58704740881bb2b8e89a0d
+    # https://github.com/stefanprodan/timoni/releases/download/v0.29.0/timoni_0.29.0_windows_amd64.zip
+    windows_amd64: sha256:834ca30196248c7bd833f338bd596b9701999cbe0d89c133dcff4ca3de7fb037
+  # https://github.com/stefanprodan/timoni/releases/download/v0.30.0/timoni_0.30.0_checksums.txt
+  '0.30.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.30.0/timoni_0.30.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:7a857d778da22f166a674d0c60ccc61384e2992b6cfcceb85be3dba6b4297704
+    # https://github.com/stefanprodan/timoni/releases/download/v0.30.0/timoni_0.30.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:672f3308aec9b378273591504ff1359e39da7f71f4add97210728ba1f0b908a3
+    # https://github.com/stefanprodan/timoni/releases/download/v0.30.0/timoni_0.30.0_linux_amd64.tar.gz
+    linux_amd64: sha256:a6012761eb6870a5c6f27d35794148836cea262536f61bbb2250caca48e708a9
+    # https://github.com/stefanprodan/timoni/releases/download/v0.30.0/timoni_0.30.0_linux_arm64.tar.gz
+    linux_arm64: sha256:cbfacbf4e9310368e360f788ab5caa761144afffcc976c971a79240dc2ddc49f
+    # https://github.com/stefanprodan/timoni/releases/download/v0.30.0/timoni_0.30.0_windows_amd64.zip
+    windows_amd64: sha256:83d46fbcb2f2902c116b435e131093e12c9a38122c5067c89269054e62208971
+  # https://github.com/stefanprodan/timoni/releases/download/v0.31.0/timoni_0.31.0_checksums.txt
+  '0.31.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.31.0/timoni_0.31.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:e730ec47da1efb2a3b4eccf9c959940e27a0279248db98a8a4f4b928a19e0281
+    # https://github.com/stefanprodan/timoni/releases/download/v0.31.0/timoni_0.31.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:b01e5cb4ee66d45acbbf6d95511604a961fee4276d162e68cd7e3b62a9543bf0
+    # https://github.com/stefanprodan/timoni/releases/download/v0.31.0/timoni_0.31.0_linux_amd64.tar.gz
+    linux_amd64: sha256:95aabcacf4e89248c55db093d53be5275ab53cc23b71910dd397ec6762596872
+    # https://github.com/stefanprodan/timoni/releases/download/v0.31.0/timoni_0.31.0_linux_arm64.tar.gz
+    linux_arm64: sha256:e7e123c7adc84e8f4a9a13b5f1c996aa28fddb6fc75a8f37914c5e08c23e99fc
+    # https://github.com/stefanprodan/timoni/releases/download/v0.31.0/timoni_0.31.0_windows_amd64.zip
+    windows_amd64: sha256:58b9e9e6fa7b22f1d9154f75a57378902d9f1781c4f4fc70329d17625db9ee1c
+  # https://github.com/stefanprodan/timoni/releases/download/v0.32.0/timoni_0.32.0_checksums.txt
+  '0.32.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.32.0/timoni_0.32.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:1c24b7501d9d87554ca89b284f38553ea2c70171bf2466f997258e2871d12b88
+    # https://github.com/stefanprodan/timoni/releases/download/v0.32.0/timoni_0.32.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:e389763b0d72b8eaa35e5c4f910dec47b228ebc27667ffc68a2e097aa192852b
+    # https://github.com/stefanprodan/timoni/releases/download/v0.32.0/timoni_0.32.0_linux_amd64.tar.gz
+    linux_amd64: sha256:4e1cf845f521bf780000cbef1931768772fc9713afa1c45c54413b8ddfb90aab
+    # https://github.com/stefanprodan/timoni/releases/download/v0.32.0/timoni_0.32.0_linux_arm64.tar.gz
+    linux_arm64: sha256:a83b06dc0a3c252be90ba3095347a4734c6a647a817a59c61dc004208359e8cb
+    # https://github.com/stefanprodan/timoni/releases/download/v0.32.0/timoni_0.32.0_windows_amd64.zip
+    windows_amd64: sha256:76fd669f54e3f4942e2906d1d84ded5a7c819794b20eb903f740f9b232662267
+  # https://github.com/stefanprodan/timoni/releases/download/v0.33.0/timoni_0.33.0_checksums.txt
+  '0.33.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.33.0/timoni_0.33.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:b9dfec9e38009ed7fcf62ab8e2b8b2a9d8e5fd2fcce1f8df32cbef122042ac4f
+    # https://github.com/stefanprodan/timoni/releases/download/v0.33.0/timoni_0.33.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:65abc8cfa3839c78df16ac3c2c376478050bcaef506318498d9155d049bc2b55
+    # https://github.com/stefanprodan/timoni/releases/download/v0.33.0/timoni_0.33.0_linux_amd64.tar.gz
+    linux_amd64: sha256:830cb40a45d22d062af3f7b0bb4058b5ce4495918c8d9a2c2375bc9f2a8d70bb
+    # https://github.com/stefanprodan/timoni/releases/download/v0.33.0/timoni_0.33.0_linux_arm64.tar.gz
+    linux_arm64: sha256:79fe26b750084f069540941990eb2eae7eb20ec5640ed92b2029002fda41be24
+    # https://github.com/stefanprodan/timoni/releases/download/v0.33.0/timoni_0.33.0_windows_amd64.zip
+    windows_amd64: sha256:be295167e1b85c18b3fc027ec064e2646b60526b244e1533e2c13ba95479a16e
+  # https://github.com/stefanprodan/timoni/releases/download/v0.34.0/timoni_0.34.0_checksums.txt
+  '0.34.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.34.0/timoni_0.34.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:565213cba5fcc0fe297383241edb180a872ce09dd72ddf2eeaf996dc4c8195b6
+    # https://github.com/stefanprodan/timoni/releases/download/v0.34.0/timoni_0.34.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:673bde5ccf8b14fcde95335c4c72d05a08341faa07aa79d912e6bfc6523a5625
+    # https://github.com/stefanprodan/timoni/releases/download/v0.34.0/timoni_0.34.0_linux_amd64.tar.gz
+    linux_amd64: sha256:232c5f20fb397981143ecb150bcb268e3131809c144e8a3368d8d81a0d2406f4
+    # https://github.com/stefanprodan/timoni/releases/download/v0.34.0/timoni_0.34.0_linux_arm64.tar.gz
+    linux_arm64: sha256:0794a36cebd5409b1bdcb81e8ecd0258f57a3dddd784426be1df869602e4fdfa
+    # https://github.com/stefanprodan/timoni/releases/download/v0.34.0/timoni_0.34.0_windows_amd64.zip
+    windows_amd64: sha256:656d9cb0a76237154a8c716ecd569d3dae630fe9627d1af2c8bb047617865e75
+  # https://github.com/stefanprodan/timoni/releases/download/v0.35.0/timoni_0.35.0_checksums.txt
+  '0.35.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.35.0/timoni_0.35.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:42ca36f5b368535fad5ad0932ca2e0457cfd56a6a6141289e5938211962d68be
+    # https://github.com/stefanprodan/timoni/releases/download/v0.35.0/timoni_0.35.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:68bd5ae946773cdc5687d2c024776d5f1be9012de9c6e21ed821ea97800b235c
+    # https://github.com/stefanprodan/timoni/releases/download/v0.35.0/timoni_0.35.0_linux_amd64.tar.gz
+    linux_amd64: sha256:97acb4d8f6d3681c090ed8f048fe47d73c149a6d373974377092edd9cd5a852d
+    # https://github.com/stefanprodan/timoni/releases/download/v0.35.0/timoni_0.35.0_linux_arm64.tar.gz
+    linux_arm64: sha256:8df20f8f455c78357cf8365c36bccb19201c10e70d758adc3b2ddcbd8928d833
+    # https://github.com/stefanprodan/timoni/releases/download/v0.35.0/timoni_0.35.0_windows_amd64.zip
+    windows_amd64: sha256:57279e44caf49bf99f9cc8b93baa5eebf8c82e2c935ce27e90f1e00d299c47bb
+  # https://github.com/stefanprodan/timoni/releases/download/v0.36.0/timoni_0.36.0_checksums.txt
+  '0.36.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.36.0/timoni_0.36.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:61ca134a86b3379b2f5857a78fee45c8899f3b9f5f33fae1daf08008eaeb26f4
+    # https://github.com/stefanprodan/timoni/releases/download/v0.36.0/timoni_0.36.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:ed72d051a7c5deea2e2146fac8e2d960c9611517578e65c6e1daafb6f3f80cd9
+    # https://github.com/stefanprodan/timoni/releases/download/v0.36.0/timoni_0.36.0_linux_amd64.tar.gz
+    linux_amd64: sha256:dd0eb35cfa54aa39dd066dffc876b4d93488dd9c6230ebd3194a0d79e64f78f0
+    # https://github.com/stefanprodan/timoni/releases/download/v0.36.0/timoni_0.36.0_linux_arm64.tar.gz
+    linux_arm64: sha256:bafd6a99d8104fb8fc8671cf925ab2ee2b363d82c92a85cf875ba35ed8fec1cd
+    # https://github.com/stefanprodan/timoni/releases/download/v0.36.0/timoni_0.36.0_windows_amd64.zip
+    windows_amd64: sha256:39d6bd87221af98a0993b9feecbbd471d341497fc4c884553ec7249398a2313b
+  # https://github.com/stefanprodan/timoni/releases/download/v0.37.0/timoni_0.37.0_checksums.txt
+  '0.37.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.37.0/timoni_0.37.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:f95897e183687eec9ad0374f7790d1d46f9941662521bff5ce24421261459eca
+    # https://github.com/stefanprodan/timoni/releases/download/v0.37.0/timoni_0.37.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:aff064be721729bc595c8736ad779466e2eafbd5dcd3e455a18216cce0422c55
+    # https://github.com/stefanprodan/timoni/releases/download/v0.37.0/timoni_0.37.0_linux_amd64.tar.gz
+    linux_amd64: sha256:bfbc3e7b6819a290bf92b2251defba325c0f7aeaeb4c46f1ed02614a4fe40ae7
+    # https://github.com/stefanprodan/timoni/releases/download/v0.37.0/timoni_0.37.0_linux_arm64.tar.gz
+    linux_arm64: sha256:ba2f67557eb5c345d57c8df474483c5115fff67f94f67b596ff02845901aa56f
+    # https://github.com/stefanprodan/timoni/releases/download/v0.37.0/timoni_0.37.0_windows_amd64.zip
+    windows_amd64: sha256:6efff7300cd6cfae6098df913dd67d1d70d7cbbaf940acc0022ba69a7aca8175
+  # https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_checksums.txt
+  '0.38.0':
+    # https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:36b148e9c0e352e9eb4f82ecac66ea3b72cce8382df1ae1e8eda534ee3870f29
+    # https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:a0ed75848defbdfbb24f35a06ef654e63549073aa969295a2294feb31f886691
+    # https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_linux_amd64.tar.gz
+    linux_amd64: sha256:ca7a2f5e5a322dce76a1e33220584d61195e987af90eea47f26a5635dc5a3c41
+    # https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_linux_arm64.tar.gz
+    linux_arm64: sha256:1ce88483b7325040e594458e5e717a17481725cfc2f176be8013d2289026c829
+    # https://github.com/stefanprodan/timoni/releases/download/v0.38.0/timoni_0.38.0_windows_amd64.zip
+    windows_amd64: sha256:e664cfc7c7507a71605d5932c8a249a3151d035e416ec85ce6778387cd995ff4
